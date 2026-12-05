@@ -1,0 +1,4 @@
+node_modules/
+.proteus/
+.DS_Store
+*.log

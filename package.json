@@ -1,0 +1,30 @@
+{
+  "name": "proteus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local web app that agents reshape while it runs. Starts as one chat; your data syncs between machines through git.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "start": "tsx src/main.ts",
+    "check": "tsc --noEmit",
+    "daemon": "tsx scripts/daemon.ts",
+    "daemon:install": "tsx scripts/daemon.ts install",
+    "daemon:uninstall": "tsx scripts/daemon.ts uninstall",
+    "daemon:restart": "tsx scripts/daemon.ts restart",
+    "daemon:status": "tsx scripts/daemon.ts status",
+    "daemon:logs": "tsx scripts/daemon.ts logs"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.332",
+    "@hono/node-server": "^2.1.11",
+    "@starfederation/datastar-sdk": "^1.0.0",
+    "hono": "^4.13.23",
+    "marked": "^18.3.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15"
+  }
+}
